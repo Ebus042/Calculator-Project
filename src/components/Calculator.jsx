@@ -2,6 +2,12 @@ import { useState } from "react";
 import { motion } from "framer-motion";
 
 const Calculator = ({ handleReturn }) => {
+  const classes =
+    "font-poppins font-bold text-4xl break-all bg-gradient-to-tr from-blue-400 via-blue-900 to-purple-300 bg-clip-text text-transparent";
+
+  const buttonClasses =
+    "bg-gradient-to-l from-red-500 via-pink-400 to-yellow-700 px-2 rounded-md shadow-md text-whitehover:bg-gradient-to-l hover:from-red-950 hover:to-pink-800 hover:opacity-80 transition-all duration-500 ease-in-out py-1";
+
   const [value, setValue] = useState("");
   const buttons = [
     "7",
@@ -55,9 +61,7 @@ const Calculator = ({ handleReturn }) => {
         initial={{ y: -200, opacity: 0 }}
         animate={{ y: 0, opacity: 1 }}
         transition={{ duration: 1, ease: "easeOut" }}
-        className="bg-gradient-to-l from-red-500 via-pink-400 to-yellow-700 px-2 rounded-md shadow-md text-white
-         hover:bg-gradient-to-l hover:from-red-950 hover:to-pink-800
-         hover:opacity-80 transition-all duration-500 ease-in-out py-1"
+        className={buttonClasses}
         onClick={() => handleReturn()}
       >
         Back to Homepage
@@ -65,9 +69,8 @@ const Calculator = ({ handleReturn }) => {
 
       <div className="flex justify-center items-center flex-col">
         <div className="my-8">
-          <h2 className="font-poppins font-bold text-4xl bg-gradient-to-tr from-blue-400 via-blue-900 to-purple-300 bg-clip-text text-transparent">
-            NEA-DEV Calculator
-          </h2>
+          <h2 className={classes}>NEA-DEV</h2>
+          <span className={classes}>Calculator</span>
         </div>
         <motion.div
           initial={{ y: 200, opacity: 0 }}
