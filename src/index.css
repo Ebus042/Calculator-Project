@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  /* background-color: #fff; */
+  height: 100vh;
+  background-image: linear-gradient(to bottom, #ff8080, #ff4d4d, #b366b3);
+}
