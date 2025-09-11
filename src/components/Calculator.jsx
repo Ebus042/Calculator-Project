@@ -6,7 +6,7 @@ const Calculator = ({ handleReturn }) => {
     "font-poppins font-bold text-4xl break-all bg-gradient-to-tr from-blue-400 via-blue-900 to-purple-300 bg-clip-text text-transparent";
 
   const buttonClasses =
-    "bg-gradient-to-l from-red-500 via-pink-400 to-yellow-700 px-2 rounded-md shadow-md text-whitehover:bg-gradient-to-l hover:from-red-950 hover:to-pink-800 hover:opacity-80 transition-all duration-500 ease-in-out py-1";
+    "bg-gradient-to-l from-red-500 via-pink-400 to-yellow-700 font-poppins text-white px-2 rounded-md shadow-md text-whitehover:bg-gradient-to-l hover:from-red-950 hover:to-pink-800 hover:opacity-80 transition-all duration-500 ease-in-out py-1";
 
   const [value, setValue] = useState("");
   const buttons = [
